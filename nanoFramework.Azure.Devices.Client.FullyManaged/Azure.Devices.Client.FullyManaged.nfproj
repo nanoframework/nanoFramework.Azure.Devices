@@ -138,10 +138,10 @@
       <HintPath>..\packages\nanoFramework.Json.3.0.0-preview.40\lib\netnano1.0\nanoFramework.Json.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.M2Mqtt.Core, Version=6.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\packages\nanoFramework.M2Mqtt.Core.6.0.0-preview.54\lib\netnano1.0\nanoFramework.M2Mqtt.Core.dll</HintPath>
+      <HintPath>..\packages\nanoFramework.M2Mqtt.Core.6.0.0-preview.55\lib\netnano1.0\nanoFramework.M2Mqtt.Core.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.Runtime.Native, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\packages\nanoFramework.Runtime.Native.2.0.0-preview.34\lib\netnano1.0\nanoFramework.Runtime.Native.dll</HintPath>
+      <HintPath>..\packages\nanoFramework.Runtime.Native.2.0.0-preview.36\lib\netnano1.0\nanoFramework.Runtime.Native.dll</HintPath>
     </Reference>
     <Reference Include="nanoFramework.System.Collections, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
       <HintPath>..\packages\nanoFramework.System.Collections.2.0.0-preview.36\lib\netnano1.0\nanoFramework.System.Collections.dll</HintPath>
@@ -153,7 +153,7 @@
       <HintPath>..\packages\nanoFramework.System.IO.Streams.2.0.0-preview.36\lib\netnano1.0\System.IO.Streams.dll</HintPath>
     </Reference>
     <Reference Include="System.Threading, Version=2.0.0.0, Culture=neutral, PublicKeyToken=c07d481e9758c731">
-      <HintPath>..\packages\nanoFramework.System.Threading.2.0.0-preview.24\lib\netnano1.0\System.Threading.dll</HintPath>
+      <HintPath>..\packages\nanoFramework.System.Threading.2.0.0-preview.26\lib\netnano1.0\System.Threading.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
