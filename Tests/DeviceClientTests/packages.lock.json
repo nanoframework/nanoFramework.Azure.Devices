@@ -4,15 +4,15 @@
     ".NETnanoFramework,Version=v1.0": {
       "nanoFramework.CoreLibrary": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.137, 2.0.0-preview.137]",
-        "resolved": "2.0.0-preview.137",
-        "contentHash": "sW3OdQeRoO1qGrgIXdTGz0oe5+qyQLQiDrsrCxVo0JYnT8OCkyE0kOg+TINFp95xJtxU6YovkxJ/ktrkNuYMrg=="
+        "requested": "[2.0.0-preview.149, 2.0.0-preview.149]",
+        "resolved": "2.0.0-preview.149",
+        "contentHash": "pcXcvNJiWW5Qlu4stFC3rqU2rLE8PMOZHTMBuWVEsURhNYZabSzv8Tf4iIa0wY/Mvs6/pPMWB4aX+C0IhhGHuQ=="
       },
       "nanoFramework.M2Mqtt": {
         "type": "Direct",
-        "requested": "[6.0.0-preview.56, 6.0.0-preview.56]",
-        "resolved": "6.0.0-preview.56",
-        "contentHash": "o42eM92P5qOsDSQOPnpp7l44M3C5rAPStk+6sEIUahke2NoiX6sVXf0Sqb2bO8rZ2cU3fisxYGlQLRhpWZWzpQ=="
+        "requested": "[6.0.0-preview.58, 6.0.0-preview.58]",
+        "resolved": "6.0.0-preview.58",
+        "contentHash": "lWMXte2b723RhrJqCI/VP51utyppCh9tnaVPO6Hw82nSRpEDHf6aRq7ZUpIX2H9hP2rDSbmkinRITRXjw6M6DQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",
@@ -28,9 +28,9 @@
       },
       "nanoFramework.System.Collections": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.36, 2.0.0-preview.36]",
-        "resolved": "2.0.0-preview.36",
-        "contentHash": "SaYE0SDWnIclfR4WlOzzDHlgxmGWJJRdTjnU6P9W7udjw0JgpUuO9ooN6onoWQtmmv6XhALAqy408HNdX0zxeQ=="
+        "requested": "[2.0.0-preview.39, 2.0.0-preview.39]",
+        "resolved": "2.0.0-preview.39",
+        "contentHash": "opK+xT+RWdydYNbVdHMgmZoRM8ngFmVnYTVVx1VZPKQfPjhUYa5NRnhDT8ixM8PjlDDt/1x/lflAXrszqrS9HA=="
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
@@ -52,9 +52,9 @@
       },
       "nanoFramework.System.Threading": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.26, 2.0.0-preview.26]",
-        "resolved": "2.0.0-preview.26",
-        "contentHash": "klhLkM0Lvp2ZsQ1v5qR/PQHDdWeCetPdNeW1wnkMRkYqdnq7x/B/lkNSKCkGizbXI3x7ROCcJVdC8IssgJD6+Q=="
+        "requested": "[2.0.0-preview.29, 2.0.0-preview.29]",
+        "resolved": "2.0.0-preview.29",
+        "contentHash": "0zi0WlswIelT0zXAdLyhWlgTzOUNAtN63BrfYtqYF6pPsJtjiLS35WirpoeI4h9LHobpRh5qaerT0A20A/uc0A=="
       },
       "nanoFramework.TestFramework": {
         "type": "Direct",
