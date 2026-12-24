@@ -52,9 +52,9 @@
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.37, 2.0.0-preview.37]",
-        "resolved": "2.0.0-preview.37",
-        "contentHash": "ap362js3FGZMaSqz+nPBv+YokvgdYmuB7BKO8NcLu3VEs+1/U6Qf6skxXvWMC68CeEMbDAbAsURA4zUlQ5vQdA=="
+        "requested": "[2.0.0-preview.38, 2.0.0-preview.38]",
+        "resolved": "2.0.0-preview.38",
+        "contentHash": "eo8faV1108yb5Efh2+n2UxSVOnDLgDLhFEB7d9v7v44nBTcNhvkJmPMLfGxfp66xXozLN8xmO2DU0Bq4aa6lXg=="
       },
       "nanoFramework.System.Text": {
         "type": "Direct",
