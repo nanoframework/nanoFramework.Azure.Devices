@@ -10,9 +10,9 @@
       },
       "nanoFramework.M2Mqtt": {
         "type": "Direct",
-        "requested": "[6.0.0-preview.60, 6.0.0-preview.60]",
-        "resolved": "6.0.0-preview.60",
-        "contentHash": "KvRQmAAYbz7shs8B+7FsBJ5p9zGy/kbgEjOdtctksKBXMadIGAW4LmGdx8/emx6gPXblZPAgvCU5mAyRWLQ5Dw=="
+        "requested": "[6.0.0-preview.61, 6.0.0-preview.61]",
+        "resolved": "6.0.0-preview.61",
+        "contentHash": "jmh/JkYyd4UmSl1dhvqf1fj6cGI/PNpM5OaHtzEMuah30Ho6NTR17cIiYaj8t6vP2LDyOsobTdtHWIgq4+0DXQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",
@@ -40,9 +40,9 @@
       },
       "nanoFramework.System.Net": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.70, 2.0.0-preview.70]",
-        "resolved": "2.0.0-preview.70",
-        "contentHash": "tlbsSVZpLsPxfnloMhgsYWr0l4h9heyH8flRGNzsBZpVoCypS2I6elxs9eM+oa3liLql9NumnI0AdawUxQUYOQ=="
+        "requested": "[2.0.0-preview.71, 2.0.0-preview.71]",
+        "resolved": "2.0.0-preview.71",
+        "contentHash": "Uns0vg/QblBcvwv7DojxsuHj2bqysKGle3BVIXEEKw2KfIPHxbJh27R8JrkrMCVlOabTG1BKgStoh+qIWlQSTw=="
       },
       "nanoFramework.System.Text": {
         "type": "Direct",
