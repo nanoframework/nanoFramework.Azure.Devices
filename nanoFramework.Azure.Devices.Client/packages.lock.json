@@ -34,15 +34,15 @@
       },
       "nanoFramework.M2Mqtt": {
         "type": "Direct",
-        "requested": "[6.0.0-preview.58, 6.0.0-preview.58]",
-        "resolved": "6.0.0-preview.58",
-        "contentHash": "lWMXte2b723RhrJqCI/VP51utyppCh9tnaVPO6Hw82nSRpEDHf6aRq7ZUpIX2H9hP2rDSbmkinRITRXjw6M6DQ=="
+        "requested": "[6.0.0-preview.59, 6.0.0-preview.59]",
+        "resolved": "6.0.0-preview.59",
+        "contentHash": "PokfWh0o3GJChkN2qXhvP/5CrNey7SG+4/L8NnfXAEoQqhHFNdrwD4yUxcj0FySiOnZyRB2VAsQx4BJTyznbPQ=="
       },
       "nanoFramework.M2Mqtt.Core": {
         "type": "Direct",
-        "requested": "[6.0.0-preview.58, 6.0.0-preview.58]",
-        "resolved": "6.0.0-preview.58",
-        "contentHash": "3wo7eFvbB+xMzFSIcvBy6wewx1Q0Ix9FEzBPKVH2+z1FOZVm6D9GQyAhPR7fO2d1yNAM4tlcmq8nyrUMzRuZ4g=="
+        "requested": "[6.0.0-preview.59, 6.0.0-preview.59]",
+        "resolved": "6.0.0-preview.59",
+        "contentHash": "fIftzXzVulJd3vaQRdUGQ6A9XvQ19Dj7iJ57w0dsn6YzmQVwYTW0VqGvy2P8SDGzQyz/I8ycZVjEJSMcLkwr7A=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",

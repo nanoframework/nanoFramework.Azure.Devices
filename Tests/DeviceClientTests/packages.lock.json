@@ -10,9 +10,9 @@
       },
       "nanoFramework.M2Mqtt": {
         "type": "Direct",
-        "requested": "[6.0.0-preview.58, 6.0.0-preview.58]",
-        "resolved": "6.0.0-preview.58",
-        "contentHash": "lWMXte2b723RhrJqCI/VP51utyppCh9tnaVPO6Hw82nSRpEDHf6aRq7ZUpIX2H9hP2rDSbmkinRITRXjw6M6DQ=="
+        "requested": "[6.0.0-preview.59, 6.0.0-preview.59]",
+        "resolved": "6.0.0-preview.59",
+        "contentHash": "PokfWh0o3GJChkN2qXhvP/5CrNey7SG+4/L8NnfXAEoQqhHFNdrwD4yUxcj0FySiOnZyRB2VAsQx4BJTyznbPQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",
